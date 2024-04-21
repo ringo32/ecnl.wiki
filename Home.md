@@ -1,4 +1,5 @@
-Welcome to the Support-wiki32 wiki!
+Welkom bij endeavouros Communitty NL wiki
+
 
 
 Sort collection of support items.
